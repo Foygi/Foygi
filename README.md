@@ -1,16 +1,16 @@
-## Hi there 👋
+## Helloo guyss!! 😝
 
-<!--
-**Mauriciokappke/Mauriciokappke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm from **Brasil** 🇧🇷, RS 🧉;  
+I'm **14** years old;  
+I'm **3x medalist** of the **OBR** (Olímpiada Brasileira de Robótica - Brasil) with **Fuzzy** Technology School:
+- 1x 🥈**National Silver Medalist** in the Theoretical Category, **Level 3 - 2025**;
+- 1x 🏅**Exceptional Dedication** in the Practical Category, **Level 1 - 2025**;
+- 2x 🏅**Nacional Honor of Merit** in the Theoretical Category, **Level 2 - 2022, 2023**.
 
-Here are some ideas to get you started:
+I had won others municipal championships with **Fuzzy** Technology School:
+- 2x 🥉**Third Place** in the "Afubra Verde é Vida", **Level 1 - 2024, 2025**
+- 1x 🥈**Second Place** in the "Afubra Verde é Vida", **Level 1 - 2023**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have some others good positions:
+- 1x 🏅**Fourth Place** in the OBR Regional Practical Category, **Level 2 - 2026**
+- 1x 🏅**Fourth Place** in the OBR State Practical Category, **Level 1 - 2025**
