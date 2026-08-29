@@ -1,6 +1,6 @@
 ## Helloo guyss!! 😝
 
-I'm from **Brasil** 🇧🇷, RS 🧉;  
+I'm from **Brazil** 🇧🇷, RS 🧉;  
 I'm **14** years old;  
 My current team is **Gigaflops** from Fuzzy Technology School;  
 I'm **4x medalist** of the **OBR** (Olímpiada Brasileira de Robótica - Brasil) with **Fuzzy Technology School**:
